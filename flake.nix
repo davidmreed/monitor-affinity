@@ -22,7 +22,7 @@
             openssl
             rustfmt
             rust-analyzer
-            xorg.libxcb
+            libxcb
           ];
         };
 
@@ -38,8 +38,8 @@
           };
 
           cargoHash = "sha256-uH2jQyxY5xBxGvHvTqiS20pKUlaUroDvxsaeuaKf63M=";
-          nativeBuildInputs = with pkgs; [ xorg.libxcb ];
-          buildInputs = with pkgs; [ xorg.libxcb ];
+          nativeBuildInputs = with pkgs; [ libxcb ];
+          buildInputs = with pkgs; [ libxcb ];
 
           meta = {
             description = "Route bars and widgets to monitors based on criteria like \"largest\" or \"rightmost\".";
